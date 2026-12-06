@@ -1,16 +1,43 @@
-# React + Vite
+# Santhipriyan R — Software Engineering Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Personal developer portfolio showcasing full-stack software engineering projects, AI/RAG systems, verified certifications, and academic milestones.
 
-Currently, two official plugins are available:
+🌐 **Live Demo:** [https://santhipriyan-portfolio.vercel.app/](https://santhipriyan-portfolio.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Key Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Interactive Constellation & Motion UI:** Custom HTML5 Canvas particle constellation with click shockwaves, cursor spotlight aura, magnetic buttons, and 3D perspective tilt cards.
+- **Featured Systems Showcase:** Detailed project cards and architecture modals for **CareLens AI** (Clinical Decision Support & RAG Medical Report Analysis) and **CareFlow** (Full-Stack Clinic & Patient Management Platform).
+- **Interactive Skills Matrix:** Filterable technical stack across Languages, Frontend, Backend, AI/ML, Databases & Deployment, and Core CS Concepts.
+- **Verified Credentials Lightbox:** Interactive certificate viewer for Google Career Certificates (Coursera) and LaunchED Global Web Development Internship with credential verification links.
+- **Integrated Resume Modal & Download:** In-app PDF preview modal (`createPortal`) and instant download for `Santhipriyan_R_Resume.pdf`.
+- **Direct Contact Hub:** One-click clipboard copy for contact details and pre-formatted `mailto:` composer.
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js (Vite), Tailwind CSS
+- **Icons:** Lucide React, React Icons
+- **Graphics & Motion:** HTML5 Canvas API, CSS Keyframe Animations, IntersectionObserver
+- **Deployment:** Vercel
+
+---
+
+## 📁 Project Structure
+
+```text
+santhipriyan-portfolio/
+├── public/
+│   ├── certs/                        # Certificate scan assets
+│   ├── Santhipriyan-dp.jpeg          # Profile portrait
+│   └── Santhipriyan_R_Resume.pdf     # Downloadable & embedded resume
+├── src/
+│   ├── App.jsx                       # Main portfolio application & components
+│   ├── index.css                     # Tailwind CSS entry & global styles
+│   └── main.jsx                      # React root mount
+├── index.html
+├── package.json
+└── vite.config.js
